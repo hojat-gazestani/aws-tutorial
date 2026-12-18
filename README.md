@@ -15,7 +15,7 @@ The exercises build and scale a sample employee-directory application on AWS. Th
 
 ## YouTube tutorial series
 
-Watch the companion playlist: [AWS tutorial series on YouTube](https://studio.youtube.com/playlist/PLiOKisJtnuNsfVFNx15YFYmmAhmsc_3me/edit).
+Watch the companion playlist: [AWS tutorial series on YouTube](https://www.youtube.com/playlist?list=PLiOKisJtnuNsfVFNx15YFYmmAhmsc_3me).
 
 ## Repository structure
 
